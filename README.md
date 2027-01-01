@@ -63,3 +63,7 @@ Random details (hit timing, string grains, reverb tails) come from seeded genera
 ## Samples
 
 The files in `samples/` are CC0. Their licence is in `samples/LICENSE.txt`.
+
+## Credits
+
+Co-authored by Claude.
