@@ -1,0 +1,7 @@
+__pycache__/
+# source audio and renders stay out of the repository
+/input/
+/out/
+*.mp3
+*.wav
+!samples/*.wav
